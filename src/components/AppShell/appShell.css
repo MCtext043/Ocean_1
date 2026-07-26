@@ -1,0 +1,117 @@
+.app {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.appHeader {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(11, 12, 16, 0.86);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+
+.appHeaderInner {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  gap: var(--s-6);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: 10px 12px;
+  border-radius: var(--radius-12);
+}
+
+.brandMark {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow: 0 0 0 6px rgba(227, 18, 33, 0.16);
+}
+
+.brandText {
+  font-weight: 650;
+  letter-spacing: 0.4px;
+}
+
+.nav {
+  display: inline-flex;
+  gap: var(--s-2);
+  margin-right: auto;
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: var(--radius-12);
+  color: var(--muted);
+}
+
+.navLink:hover {
+  background: rgba(231, 231, 234, 0.06);
+  color: var(--text);
+}
+
+.navLinkActive {
+  background: rgba(231, 231, 234, 0.08);
+  color: var(--text);
+}
+
+.headerActions {
+  display: inline-flex;
+  gap: var(--s-2);
+}
+
+.resumeBar {
+  border-bottom: 1px solid var(--border);
+  background: rgba(20, 22, 34, 0.7);
+}
+
+.resumeBarInner {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-6);
+}
+
+.resumeText {
+  color: rgba(231, 231, 234, 0.9);
+}
+
+.resumeMeta {
+  color: var(--muted);
+}
+
+.appMain {
+  flex: 1 1 auto;
+  padding: var(--s-8) 0 var(--s-12);
+}
+
+.appFooter {
+  border-top: 1px solid var(--border);
+  padding: var(--s-6) 0;
+  background: rgba(16, 17, 26, 0.35);
+}
+
+.appFooterInner {
+  display: flex;
+  gap: var(--s-6);
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footerMuted {
+  color: var(--faint);
+  font-size: 14px;
+}
+

@@ -1,0 +1,66 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  border-radius: var(--radius-12);
+  border: 1px solid transparent;
+  cursor: pointer;
+  user-select: none;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-sm {
+  height: 36px;
+  padding: 0 12px;
+  font-size: 14px;
+}
+
+.btn-md {
+  height: 44px;
+  padding: 0 16px;
+  font-size: 15px;
+}
+
+.btn-lg {
+  height: 52px;
+  padding: 0 18px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: rgba(255, 255, 255, 0.96);
+}
+
+.btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+.btn-secondary {
+  background: rgba(231, 231, 234, 0.08);
+  border-color: rgba(231, 231, 234, 0.14);
+  color: rgba(231, 231, 234, 0.92);
+}
+
+.btn-secondary:hover {
+  background: rgba(231, 231, 234, 0.12);
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: rgba(231, 231, 234, 0.16);
+  color: rgba(231, 231, 234, 0.9);
+}
+
+.btn-ghost:hover {
+  background: rgba(231, 231, 234, 0.06);
+}
+

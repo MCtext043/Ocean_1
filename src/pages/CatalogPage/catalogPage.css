@@ -1,0 +1,316 @@
+.heroRow {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: var(--s-8);
+  padding: var(--s-8);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-16);
+  background: rgba(20, 22, 34, 0.55);
+  box-shadow: var(--shadow-1);
+}
+
+.heroCopy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+
+.heroEyebrow {
+  color: var(--muted);
+  font-size: 14px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.heroTitle {
+  margin: 0;
+  font-size: 44px;
+  line-height: 1.08;
+  letter-spacing: -0.6px;
+}
+
+.heroSubtitle {
+  margin: 0;
+  color: var(--muted);
+  max-width: 58ch;
+}
+
+.heroActions {
+  display: inline-flex;
+  gap: var(--s-3);
+  padding-top: var(--s-2);
+  flex-wrap: wrap;
+}
+
+.heroPoster {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.heroPosterInner {
+  width: 280px;
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-16);
+  border: 1px solid rgba(231, 231, 234, 0.18);
+  background: rgba(16, 17, 26, 0.7);
+  box-shadow: var(--shadow-2);
+  overflow: hidden;
+  position: relative;
+}
+
+.heroPosterTop {
+  height: 62%;
+  border-bottom: 1px solid rgba(231, 231, 234, 0.12);
+  background: rgba(231, 231, 234, 0.06);
+}
+
+.heroPosterBottom {
+  height: 38%;
+  background: rgba(231, 231, 234, 0.03);
+}
+
+.searchRow {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: var(--s-4);
+  align-items: center;
+  padding: var(--s-8) 0 var(--s-6);
+}
+
+.searchLabel {
+  color: var(--muted);
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.searchInput {
+  height: 48px;
+  border-radius: var(--radius-12);
+  border: 1px solid rgba(231, 231, 234, 0.18);
+  background: rgba(16, 17, 26, 0.65);
+  padding: 0 14px;
+}
+
+.searchInput::placeholder {
+  color: rgba(231, 231, 234, 0.45);
+}
+
+.gridSection {
+  padding-top: var(--s-4);
+}
+
+.gridHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  margin-bottom: var(--s-4);
+}
+
+.gridTitle {
+  font-weight: 650;
+  letter-spacing: 0.2px;
+}
+
+.posterGrid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: var(--s-4);
+}
+
+.posterBtn {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.posterArt {
+  border-radius: var(--radius-12);
+  border: 1px solid rgba(231, 231, 234, 0.12);
+  background: rgba(16, 17, 26, 0.7);
+  overflow: hidden;
+  aspect-ratio: 2 / 3;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  position: relative;
+}
+
+.posterArtInner {
+  position: absolute;
+  inset: 0;
+  padding: var(--s-4);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: var(--s-2);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.posterTitle {
+  font-weight: 650;
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+.posterMeta {
+  color: rgba(231, 231, 234, 0.7);
+  font-size: 12px;
+}
+
+.posterCaption {
+  padding-top: var(--s-2);
+}
+
+.posterCaptionTitle {
+  font-size: 14px;
+  color: rgba(231, 231, 234, 0.9);
+  line-height: 1.25;
+}
+
+.posterCaptionMeta {
+  margin-top: 2px;
+  font-size: 12px;
+  color: rgba(231, 231, 234, 0.6);
+}
+
+@media (max-width: 1100px) {
+  .heroRow {
+    grid-template-columns: 1fr;
+  }
+  .heroPoster {
+    justify-content: flex-start;
+  }
+  .posterGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .posterGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .searchRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-8);
+  padding-top: var(--s-2);
+}
+
+.rowHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--s-4);
+  margin-bottom: var(--s-3);
+}
+
+.rowTitle {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.rowHint {
+  color: rgba(231, 231, 234, 0.5);
+  font-size: 12px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.rowRail {
+  display: flex;
+  gap: var(--s-3);
+  overflow-x: auto;
+  padding-bottom: var(--s-2);
+  scroll-snap-type: x mandatory;
+}
+
+.rowRail::-webkit-scrollbar {
+  height: 10px;
+}
+
+.rowRail::-webkit-scrollbar-thumb {
+  background: rgba(231, 231, 234, 0.14);
+  border-radius: 999px;
+}
+
+.railItem {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  scroll-snap-align: start;
+}
+
+.railPoster {
+  width: 180px;
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-12);
+  border: 1px solid rgba(231, 231, 234, 0.12);
+  background: rgba(16, 17, 26, 0.7);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+  position: relative;
+}
+
+.railPosterInner {
+  position: absolute;
+  inset: 0;
+  padding: var(--s-4);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: var(--s-2);
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.railPosterTitle {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.25;
+  color: rgba(231, 231, 234, 0.92);
+}
+
+.railPosterMeta {
+  font-size: 12px;
+  color: rgba(231, 231, 234, 0.62);
+}
+
+.nudge {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 18px;
+  z-index: 25;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.nudgeInner {
+  pointer-events: auto;
+  width: min(720px, calc(100% - 2 * var(--s-6)));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-6);
+  padding: 14px 14px 14px 16px;
+  border-radius: var(--radius-16);
+  border: 1px solid rgba(231, 231, 234, 0.16);
+  background: rgba(16, 17, 26, 0.92);
+  box-shadow: var(--shadow-2);
+}
+
+.nudgeText {
+  color: rgba(231, 231, 234, 0.9);
+  font-weight: 650;
+  letter-spacing: 0.1px;
+}
+
